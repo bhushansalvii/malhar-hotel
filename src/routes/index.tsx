@@ -725,7 +725,7 @@ function BehindFlavors() {
   const items = [
     { img: spicesImg, title: "Single-Origin Spices", text: "Cardamom from Idukki, chilies from Guntur, saffron from Pampore — sourced direct." },
     { img: tandoorImg, title: "Clay-Tandoor Theatre", text: "A traditional bukhari fired at 480°C — the only way to lock in smoke and softness." },
-    { img: veg.url ?? VEG, title: "Hand-Ground Masalas", text: "Every base masala is roasted and stone-ground in-house, in micro-batches, weekly." },
+    { img: VEG, title: "Hand-Ground Masalas", text: "Every base masala is roasted and stone-ground in-house, in micro-batches, weekly." },
   ];
   return (
     <Section className="bg-cream-warm py-28">
